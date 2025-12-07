@@ -1,0 +1,240 @@
+/* Hero Section */
+.hero {
+  background: linear-gradient(135deg, var(--primary-green) 0%, var(--secondary-green) 100%);
+  color: var(--light-text);
+  padding: 6rem 0;
+  margin-top: -2rem;
+}
+
+.hero .container {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 3rem;
+  align-items: center;
+}
+
+.hero-content h1 {
+  color: var(--light-text);
+  font-size: 3.5rem;
+  margin-bottom: 1.5rem;
+}
+
+.hero-tagline {
+  font-size: 1.3rem;
+  margin-bottom: 2rem;
+  color: var(--pale-green);
+}
+
+.hero-buttons {
+  display: flex;
+  gap: 1rem;
+}
+
+.hero-image {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.cutlery-display {
+  display: flex;
+  gap: 2rem;
+  flex-direction: column;
+  align-items: center;
+}
+
+.edible-utensil {
+  width: 180px;
+  height: 180px;
+  position: relative;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+  animation: float 3s ease-in-out infinite;
+  background-size: contain;
+  background-repeat: no-repeat;
+  background-position: center;
+  border-radius: 10px;
+}
+
+/* Spoon - Plain/Wheat flavor */
+.edible-utensil.spoon {
+  background-image: url('/spoon.png');
+}
+
+/* Fork - Herb & Garlic flavor */
+.edible-utensil.fork {
+  background-image: url('/fork.png');
+  animation-delay: 0.3s;
+}
+
+/* Knife - Cinnamon flavor */
+.edible-utensil.knife {
+  background-image: url('/knife.png');
+  animation-delay: 0.6s;
+}
+
+.utensil-label {
+  position: absolute;
+  bottom: -35px;
+  left: 50%;
+  transform: translateX(-50%);
+  background: rgba(255, 255, 255, 0.95);
+  color: var(--primary-green);
+  padding: 0.3rem 0.8rem;
+  border-radius: 20px;
+  font-size: 0.85rem;
+  font-weight: 600;
+  white-space: nowrap;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+@keyframes float {
+  0%, 100% {
+    transform: translateY(0) rotate(-2deg);
+  }
+  50% {
+    transform: translateY(-15px) rotate(2deg);
+  }
+}
+
+/* Features Section */
+.features {
+  background-color: var(--cream);
+}
+
+.features-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 2rem;
+}
+
+.feature-card {
+  text-align: center;
+}
+
+.feature-icon {
+  font-size: 4rem;
+  margin-bottom: 1rem;
+}
+
+.feature-card h3 {
+  color: var(--primary-green);
+  margin-bottom: 1rem;
+}
+
+/* Impact Section */
+.impact {
+  background: linear-gradient(135deg, var(--light-green) 0%, var(--accent-green) 100%);
+  color: var(--dark-text);
+}
+
+.impact-stats {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 2rem;
+}
+
+.stat-card {
+  text-align: center;
+  background: white;
+}
+
+.stat-number {
+  font-size: 3.5rem;
+  font-weight: 700;
+  color: var(--primary-green);
+  margin-bottom: 0.5rem;
+}
+
+.stat-label {
+  font-size: 1.1rem;
+  color: var(--dark-text);
+}
+
+/* Testimonials Section */
+.testimonials {
+  background-color: var(--cream);
+}
+
+.testimonials-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 2rem;
+}
+
+.testimonial-card {
+  background: white;
+}
+
+.testimonial-text {
+  font-style: italic;
+  color: var(--dark-text);
+  margin-bottom: 1.5rem;
+  font-size: 1rem;
+}
+
+.testimonial-author {
+  font-weight: 600;
+  color: var(--primary-green);
+  text-align: right;
+}
+
+/* CTA Section */
+.cta {
+  background: linear-gradient(135deg, var(--primary-green) 0%, var(--secondary-green) 100%);
+  color: var(--light-text);
+  text-align: center;
+  padding: 5rem 0;
+}
+
+.cta-content h2 {
+  color: var(--light-text);
+  font-size: 2.5rem;
+  margin-bottom: 1rem;
+}
+
+.cta-content p {
+  font-size: 1.3rem;
+  margin-bottom: 2rem;
+  color: var(--pale-green);
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .hero .container {
+    grid-template-columns: 1fr;
+    text-align: center;
+  }
+
+  .hero-content h1 {
+    font-size: 2.5rem;
+  }
+
+  .hero-tagline {
+    font-size: 1.1rem;
+  }
+
+  .hero-buttons {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .cutlery-display {
+    gap: 3rem;
+  }
+
+  .edible-utensil {
+    width: 120px;
+    height: 120px;
+  }
+
+  .utensil-label {
+    font-size: 0.75rem;
+    bottom: -30px;
+  }
+
+  .features-grid,
+  .impact-stats,
+  .testimonials-grid {
+    grid-template-columns: 1fr;
+  }
+}

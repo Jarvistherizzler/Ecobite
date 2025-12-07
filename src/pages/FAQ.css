@@ -1,0 +1,133 @@
+/* FAQ Hero */
+.faq-hero {
+  background: linear-gradient(135deg, var(--accent-green) 0%, var(--light-green) 100%);
+  color: var(--dark-text);
+  padding: 5rem 0 3rem;
+  text-align: center;
+}
+
+.faq-hero h1 {
+  color: var(--dark-text);
+  font-size: 3.5rem;
+  margin-bottom: 1rem;
+}
+
+.faq-subtitle {
+  font-size: 1.3rem;
+  color: var(--primary-green);
+}
+
+/* FAQ Content */
+.faq-content {
+  padding: 5rem 0;
+  background: var(--cream);
+}
+
+.faq-list {
+  max-width: 900px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.faq-item {
+  background: white;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  overflow: hidden;
+}
+
+.faq-item:hover {
+  transform: translateX(5px);
+  box-shadow: 0 5px 20px var(--shadow);
+}
+
+.faq-item.active {
+  background: var(--pale-green);
+}
+
+.faq-question {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 1rem;
+}
+
+.faq-question h3 {
+  color: var(--primary-green);
+  font-size: 1.2rem;
+  margin: 0;
+  flex: 1;
+}
+
+.faq-icon {
+  font-size: 2rem;
+  color: var(--primary-green);
+  font-weight: 300;
+  width: 30px;
+  height: 30px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.faq-answer {
+  padding-top: 1rem;
+  animation: fadeIn 0.3s ease-in;
+}
+
+.faq-answer p {
+  color: var(--dark-text);
+  line-height: 1.8;
+  margin: 0;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(-10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* FAQ CTA */
+.faq-cta {
+  background: linear-gradient(135deg, var(--primary-green) 0%, var(--secondary-green) 100%);
+  padding: 5rem 0;
+  text-align: center;
+}
+
+.faq-cta .cta-content h2 {
+  color: var(--light-text);
+  margin-bottom: 1rem;
+}
+
+.faq-cta .cta-content p {
+  color: var(--pale-green);
+  font-size: 1.2rem;
+  margin-bottom: 2rem;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .faq-hero h1 {
+    font-size: 2.5rem;
+  }
+
+  .faq-subtitle {
+    font-size: 1.1rem;
+  }
+
+  .faq-question h3 {
+    font-size: 1rem;
+  }
+
+  .faq-icon {
+    font-size: 1.5rem;
+  }
+}
